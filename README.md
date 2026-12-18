@@ -1,4 +1,4 @@
-AM THE PERSON WHO HOLDS DIPLOMA AND BE.. WILL HOLD ARTIFICIAL INTELLIGENCE 
+DIPLOMA BE & AI....
 # Arjun | Mechanical Design Engineer & Developer
 
 I work in mechanical design and build practical software projects alongside my engineering work. I’m interested in tools that make design, calculations, and interactive ideas easier to explore.
