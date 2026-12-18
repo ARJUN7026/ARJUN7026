@@ -1,5 +1,5 @@
 DIPLOMA BE & AI....
-# Arjun | Mechanical Design Engineer & Developer
+# Arjun | Mechanical Design & Estimation Engineer & Developer
 
 I work in mechanical design and build practical software projects alongside my engineering work. I’m interested in tools that make design, calculations, and interactive ideas easier to explore.
 
