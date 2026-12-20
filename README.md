@@ -20,11 +20,9 @@ I work in mechanical design and estimation, with interests in technical drawings
 
 ## Education
 
-| Qualification / Study | Field | Status |
-| --- | --- | --- |
-| Bachelor of Engineering (BE) | Mechanical Engineering | Completed |
-| Diploma in Mechanical Engineering | Mechanical Engineering | Completed |
-| Online studies | Artificial Intelligence | Currently learning |
+- Bachelor of Engineering (BE) in Mechanical Engineering
+- Diploma in Mechanical Engineering
+- Artificial Intelligence
 
 ## Technical learning
 
