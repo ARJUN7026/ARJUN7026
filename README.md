@@ -24,15 +24,23 @@ I work in mechanical design and estimation, with interests in technical drawings
 - Diploma in Mechanical Engineering
 - Artificial Intelligence
 
-## Technical learning
+## Technology & learning
 
-| Technology | Current focus |
+| Area | Focus |
 | --- | --- |
-| ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) | Programming, calculations and automation |
-| ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) | Programming fundamentals and application development |
-| ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) | Command line and operating system fundamentals |
-| ![Google AI Studio](https://img.shields.io/badge/Google_AI_Studio-4285F4?style=flat-square&logo=google&logoColor=white) | Exploring AI models and applications |
-| ![AI](https://img.shields.io/badge/Artificial_Intelligence-6d28d9?style=flat-square) | Online studies and AI agent concepts |
+| Artificial Intelligence | AI concepts, assistants and agents |
+| Google AI Studio | Exploring models and prototyping AI applications |
+| Claude AI | Exploring reasoning, writing and coding assistance |
+| Java | Programming fundamentals and application development |
+| Python | Calculations, scripting and automation |
+| Linux | Command line and operating system fundamentals |
+
+## Engineering interests
+
+- Mechanical design and technical drawings
+- Engineering calculations and cost estimation
+- CAD workflows and design documentation
+- Process improvement and automation
 
 ## Engineering & AI
 
