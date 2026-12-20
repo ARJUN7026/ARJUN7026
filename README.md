@@ -1,49 +1,55 @@
-DIPLOMA BE & AI....
-# Arjun | Mechanical Design Engineer & Estimation Engineer @windoorstech llp
+<div align="center">
 
-I work in mechanical design and build practical software projects alongside my engineering work. I’m interested in tools that make design, calculations, and interactive ideas easier to explore.
+# Arjun
 
-[![GitHub followers](https://img.shields.io/github/followers/ARJUN7026?label=Follow&style=social)](https://github.com/ARJUN7026)
-![Focus](https://img.shields.io/badge/focus-engineering%20%2B%20software-2563eb)
-![Projects](https://img.shields.io/badge/projects-browser%20games%20%7C%20Python-7c3aed)
+### Mechanical Design & Estimation Engineer
 
-## What I’m working on
+*Exploring the intersection of mechanical engineering, artificial intelligence and programming.*
 
-- Building small browser games with **HTML, CSS, and JavaScript**
-- Learning **Python** and **Java** through hands-on projects
-- Exploring practical ways software and AI can support **mechanical design and engineering workflows**
+![Mechanical Engineering](https://img.shields.io/badge/Mechanical_Engineering-2563eb?style=flat-square)
+![AI Learner](https://img.shields.io/badge/AI_Learner-7c3aed?style=flat-square)
+![Programming Learner](https://img.shields.io/badge/Programming_Learner-0f766e?style=flat-square)
 
-## Featured projects
+</div>
 
-### Browser games
+## About me
 
-A collection of lightweight games you can explore in the browser source:
+I work in mechanical design and estimation, with an interest in engineering calculations, technical drawings, design development and process automation.
 
-| Game | Source |
-|---|---|
-| Asteroid Drift | [Open project](https://github.com/ARJUN7026/asteroid-drift) |
-| Asteroid Miner | [Open project](https://github.com/ARJUN7026/asteroid-miner) |
-| Bubble Siege | [Open project](https://github.com/ARJUN7026/bubble-siege) |
-| Cloud Hop | [Open project](https://github.com/ARJUN7026/cloud-hop) |
-| Color Switch | [Open project](https://github.com/ARJUN7026/color-switch) |
-| Comet Courier | [Open project](https://github.com/ARJUN7026/comet-courier) |
-| Crystal Dash | [Open project](https://github.com/ARJUN7026/crystal-dash) |
-| Crystal Keeper | [Open project](https://github.com/ARJUN7026/crystal-keeper) |
-| Cyber Circuit | [Open project](https://github.com/ARJUN7026/cyber-circuit) |
-| Deep Sea Dodge | [Open project](https://github.com/ARJUN7026/deep-sea-dodge) |
+I am currently studying artificial intelligence online and learning programming to explore how software can support practical engineering work.
 
-### Engineering and programming
+## Education
 
-- [Calculator Assistant](https://github.com/ARJUN7026/calculator-assistant) — Python calculator for arithmetic expressions and common phrases.
-- [Python Practice](https://github.com/ARJUN7026/python-practice) — Exercises and experiments while learning Python.
+| Qualification | Field |
+| --- | --- |
+| Bachelor of Engineering (BE) | Mechanical Engineering |
+| Diploma | Mechanical Engineering |
+
+## Work interests
+
+- Mechanical design and technical drawings
+- Engineering calculations and cost estimation
+- Design development and repeatable workflows
+- AI assistance for engineering tasks
 
 ## Tools & learning
 
-- Java
-- Python
-- Google AI Studio
-- Linux
+| Area | Current focus |
+| --- | --- |
+| Artificial Intelligence | Online studies and AI agent concepts |
+| Google AI Studio | Exploring AI models and applications |
+| Linux | Command-line tools and operating system fundamentals |
+| Python | Programming, calculations and automation |
+| Java | Programming fundamentals and application development |
+
+## Future goals
+
+I want to explore AI assistants that can help prepare design concepts and technical drawings, perform calculations, estimate costs and handle repetitive design tasks. My goal is to reduce manual effort while keeping engineering decisions and final outputs subject to human review.
+
+## Projects & practice
+
+I build small browser games and programming exercises as part of my learning. My practice includes HTML, CSS, JavaScript and Python projects, including a calculator and arcade games.
 
 ---
 
-*I learn by building, refining, and sharing practical projects.*
+*Learning continuously and connecting engineering with software.*
