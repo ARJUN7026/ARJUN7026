@@ -39,9 +39,10 @@ A collection of lightweight games you can explore in the browser source:
 
 ## Tools & learning
 
-**Building with:** HTML · CSS · JavaScript · Python  
-**Learning:** Java · AI and machine learning  
-**Background:** Mechanical engineering · Design work
+- Java
+- Python
+- Google AI Studio
+- Linux
 
 ---
 
