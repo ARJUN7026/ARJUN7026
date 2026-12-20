@@ -31,16 +31,12 @@ I work in mechanical design and estimation, with interests in technical drawings
 | 🧠 **Artificial Intelligence** | AI concepts, assistants and agents |
 | <img src="https://cdn.simpleicons.org/google/4285F4" width="22" height="22" alt="Google"> **Google AI Studio** | Exploring models and prototyping AI applications |
 | <img src="https://cdn.simpleicons.org/claude/D97757" width="22" height="22" alt="Claude"> **Claude AI** | Reasoning, writing and coding assistance |
+| <img src="https://cdn.simpleicons.org/git/F05032" width="22" height="22" alt="Git"> **Git** | Version control and tracking code changes |
 | **Grok AI** | AI assistants and research workflows |
-| <img src="https://cdn.simpleicons.org/githubcopilot/6E40C9" width="22" height="22" alt="GitHub Copilot"> **GitHub Copilot** | Coding assistance |
 | <img src="https://cdn.simpleicons.org/openjdk/ED8B00" width="22" height="22" alt="Java"> **Java** | Programming fundamentals and application development |
 | <img src="https://cdn.simpleicons.org/python/3776AB" width="22" height="22" alt="Python"> **Python** | Calculations, scripting and automation |
 | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" width="22" height="22" alt="Visual Studio Code"> **Visual Studio Code** | Code editing and programming practice |
-| <img src="https://cdn.simpleicons.org/linux/FFC107" width="22" height="22" alt="Linux"> **Linux** | Command line and operating system fundamentals |
-| <img src="https://cdn.simpleicons.org/kalilinux/557C94" width="22" height="22" alt="Kali Linux"> **Kali Linux** | Linux tools and system learning |
 | `C:\\>` **Command Prompt** | Windows command line fundamentals |
-| <img src="https://cdn.simpleicons.org/autodesk/0696D7" width="22" height="22" alt="Autodesk"> **AutoCAD LT** | Mechanical drafting and technical drawings |
-| <img src="https://cdn.simpleicons.org/dolby/0076CE" width="22" height="22" alt="Dolby"> **Dolby Access** | Audio settings and spatial sound |
 
 ## Engineering interests
 
