@@ -58,7 +58,7 @@ My interests include
 
 ## Projects & practice
 
-I use small programming projects to build practical skills, including Python calculators and browser games created with HTML, CSS and JavaScript.
+I use small programming projects to build practical skills, including Python calculators and small browser games.
 
 ---
 
