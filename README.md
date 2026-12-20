@@ -47,12 +47,12 @@ I work in mechanical design and estimation, with interests in technical drawings
 
 ## Engineering & AI
 
-I am interested in using ChatGPT to automate repetitive engineering work and support mechanical design and estimation.
+I am interested in using ChatGPT to automate repetitive engineering work and support mechanical design.
 
 My interests include
 
 - Drafting design concepts and technical documentation with AI assistance
-- Automating calculations and cost estimation workflows
+- Assisting with engineering calculations
 - Using AI assistants to organize project information and routine tasks
 - Reviewing AI outputs before applying them to engineering decisions
 
