@@ -2,7 +2,7 @@
 
 # Arjun
 
-**Mechanical Design & Estimation Engineer**
+**Mechanical Design Engineer**
 
 Mechanical Engineering · AI Studies · Programming
 
@@ -16,7 +16,7 @@ Mechanical Engineering · AI Studies · Programming
 
 ## Professional profile
 
-I work in mechanical design and estimation, with interests in technical drawings, engineering calculations, cost estimation and design development. I am studying artificial intelligence online and learning programming to explore practical applications of software in engineering.
+I work in mechanical design, with interests in technical drawings, engineering calculations and design development. I am studying artificial intelligence online and learning programming to explore practical applications of software in engineering.
 
 ## Education
 
@@ -41,7 +41,7 @@ I work in mechanical design and estimation, with interests in technical drawings
 ## Engineering interests
 
 - Mechanical design and technical drawings
-- Engineering calculations and cost estimation
+- Engineering calculations
 - CAD workflows and design documentation
 - Process improvement and automation
 
