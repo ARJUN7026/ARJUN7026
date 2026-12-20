@@ -56,6 +56,8 @@ My interests include
 - Using AI assistants to organize project information and routine tasks
 - Reviewing AI outputs before applying them to engineering decisions
 
+I am also interested in automating everyday computer tasks using AI and programming. Areas I want to explore include organizing files, preparing documents, handling repetitive data entry and creating reusable workflows.
+
 ## Projects & practice
 
 I use small programming projects to build practical skills, including Python calculators and small browser games.
