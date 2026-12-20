@@ -26,14 +26,14 @@ I work in mechanical design and estimation, with interests in technical drawings
 
 ## Technology & learning
 
-| Area | Focus |
+| Technology | Focus |
 | --- | --- |
-| Artificial Intelligence | AI concepts, assistants and agents |
-| Google AI Studio | Exploring models and prototyping AI applications |
-| Claude AI | Exploring reasoning, writing and coding assistance |
-| Java | Programming fundamentals and application development |
-| Python | Calculations, scripting and automation |
-| Linux | Command line and operating system fundamentals |
+| 🧠 **Artificial Intelligence** | AI concepts, assistants and agents |
+| <img src="https://cdn.simpleicons.org/google/4285F4" width="22" height="22" alt="Google"> **Google AI Studio** | Exploring models and prototyping AI applications |
+| <img src="https://cdn.simpleicons.org/claude/D97757" width="22" height="22" alt="Claude"> **Claude AI** | Exploring reasoning, writing and coding assistance |
+| <img src="https://cdn.simpleicons.org/openjdk/ED8B00" width="22" height="22" alt="Java"> **Java** | Programming fundamentals and application development |
+| <img src="https://cdn.simpleicons.org/python/3776AB" width="22" height="22" alt="Python"> **Python** | Calculations, scripting and automation |
+| <img src="https://cdn.simpleicons.org/linux/FFC107" width="22" height="22" alt="Linux"> **Linux** | Command line and operating system fundamentals |
 
 ## Engineering interests
 
