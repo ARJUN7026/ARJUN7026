@@ -34,6 +34,7 @@ I work in mechanical design and estimation, with interests in technical drawings
 | <img src="https://cdn.simpleicons.org/openjdk/ED8B00" width="22" height="22" alt="Java"> **Java** | Programming fundamentals and application development |
 | <img src="https://cdn.simpleicons.org/python/3776AB" width="22" height="22" alt="Python"> **Python** | Calculations, scripting and automation |
 | <img src="https://cdn.simpleicons.org/linux/FFC107" width="22" height="22" alt="Linux"> **Linux** | Command line and operating system fundamentals |
+| Grok AI | Exploring AI assistants and research workflows |
 
 ## Engineering interests
 
