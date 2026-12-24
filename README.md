@@ -2,13 +2,13 @@
 
 # Arjun
 
-**Mechanical Design Engineer | AI & Automation Enthusiast**
+### Mechanical Design Engineer | AI & Automation Enthusiast
 
-Mechanical design · Technical documentation · Intelligent workflows
+Mechanical design · Programming · AI-assisted workflows
 
-![Mechanical Engineering](https://img.shields.io/badge/Mechanical_Engineering-243b53?style=flat-square)
-![AI](https://img.shields.io/badge/Artificial_Intelligence-6d28d9?style=flat-square)
-![Automation](https://img.shields.io/badge/Workflow_Automation-0f766e?style=flat-square)
+![Mechanical Engineering](https://img.shields.io/badge/Mechanical_Engineering-243b53?style=for-the-badge)
+![Artificial Intelligence](https://img.shields.io/badge/Artificial_Intelligence-6d28d9?style=for-the-badge)
+![Automation](https://img.shields.io/badge/Automation-0f766e?style=for-the-badge)
 
 </div>
 
@@ -16,44 +16,50 @@ Mechanical design · Technical documentation · Intelligent workflows
 
 ## About me
 
-I work in mechanical design, with interests in technical drawings, engineering calculations and design development. I am learning artificial intelligence and programming to explore how software can support design work and automate repetitive computer tasks.
+I work in mechanical design, with a focus on technical drawings, engineering calculations and design development. I am learning AI and programming to explore how software can support engineering work and automate repetitive computer tasks.
 
 ## Education
 
-- Bachelor of Engineering (BE) in Mechanical Engineering
-- Diploma in Mechanical Engineering
-- Artificial Intelligence
+- **Bachelor of Engineering (BE)** — Mechanical Engineering
+- **Diploma** — Mechanical Engineering
+- **Artificial Intelligence** — Online learning
 
-## Technology & learning
+## Tools & learning
 
-| Area | Focus |
+<p>
+<img src="https://img.shields.io/badge/AI-6d28d9?style=flat-square&logo=googleassistant&logoColor=white" alt="AI">
+<img src="https://img.shields.io/badge/Google_AI_Studio-4285F4?style=flat-square&logo=google&logoColor=white" alt="Google AI Studio">
+<img src="https://img.shields.io/badge/Claude_AI-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude AI">
+<img src="https://img.shields.io/badge/Grok_AI-171717?style=flat-square" alt="Grok AI">
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java">
+<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git">
+<img src="https://img.shields.io/badge/Visual_Studio_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" alt="Visual Studio Code">
+</p>
+
+I use these tools for programming practice, exploring AI assistants and version control. I am also learning Windows command-line fundamentals.
+
+## Engineering & automation interests
+
+- AI assistants for mechanical design concepts and technical documentation
+- Automation of repetitive computer tasks, including file organization and document preparation
+- Python scripts for calculations and reusable engineering workflows
+- AI-assisted drawing workflows with human review of outputs
+
+## Selected projects
+
+| Project | What it explores |
 | --- | --- |
-| 🧠 **Artificial Intelligence** | AI assistants, agents and workflow automation |
-| <img src="https://cdn.simpleicons.org/google/4285F4" width="22" height="22" alt="Google"> **Google AI Studio** | Exploring models and prototyping AI applications |
-| <img src="https://cdn.simpleicons.org/claude/D97757" width="22" height="22" alt="Claude"> **Claude AI** | Exploring writing, reasoning and coding assistance |
-| **Grok AI** | Exploring AI assistance and research |
-| <img src="https://cdn.simpleicons.org/python/3776AB" width="22" height="22" alt="Python"> **Python** | Scripting, calculations and automation |
-| <img src="https://cdn.simpleicons.org/openjdk/ED8B00" width="22" height="22" alt="Java"> **Java** | Programming fundamentals and applications |
-| <img src="https://cdn.simpleicons.org/git/F05032" width="22" height="22" alt="Git"> **Git** | Version control |
-| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" width="22" height="22" alt="VS Code"> **Visual Studio Code** | Code editing and development |
-| **Command Prompt** | Windows command line fundamentals |
-
-## Engineering & AI interests
-
-- Exploring ChatGPT and AI assistants for mechanical design support
-- Assisting with design concepts, technical drawings and documentation
-- Automating routine computer tasks such as file organization and document preparation
-- Exploring reusable workflows for repetitive data entry and engineering calculations
-- Reviewing AI generated outputs before using them in engineering decisions
-
-## Projects & practice
-
-I build small Python calculators and browser games to practice programming. My focus is developing reusable scripts and exploring practical ways to connect AI with engineering workflows.
+| [Calculator Assistant](https://github.com/ARJUN7026/calculator-assistant) | Python command-line calculator supporting arithmetic and common phrases |
+| [Regular Polygon Calculator](https://github.com/ARJUN7026/autocad-regular-polygon) | Polygon area calculation and drawing generation |
+| [Bolt Circle Layout](https://github.com/ARJUN7026/autocad-bolt-circle) | Evenly spaced hole layouts on a pitch circle |
+| [Python Practice](https://github.com/ARJUN7026/python-practice) | Programming exercises, calculators and graphics |
+| [Asteroid Drift](https://github.com/ARJUN7026/asteroid-drift) | An arcade game focused on dodging hazards and collecting items |
 
 ---
 
 <div align="center">
 
-*Mechanical engineering · Continuous learning · Applied AI*
+*Mechanical design · AI exploration · Practical automation*
 
 </div>
