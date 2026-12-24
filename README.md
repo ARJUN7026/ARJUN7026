@@ -27,17 +27,16 @@ I work in mechanical design, with a focus on technical drawings, engineering cal
 ## Tools & learning
 
 <p>
-<img src="https://img.shields.io/badge/AI-6d28d9?style=flat-square&logo=googleassistant&logoColor=white" alt="AI">
-<img src="https://img.shields.io/badge/Google_AI_Studio-4285F4?style=flat-square&logo=google&logoColor=white" alt="Google AI Studio">
-<img src="https://img.shields.io/badge/Claude_AI-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude AI">
-<img src="https://img.shields.io/badge/Grok_AI-171717?style=flat-square" alt="Grok AI">
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
-<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java">
-<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git">
+<img src="https://img.shields.io/badge/CMD-333333?style=flat-square&logo=windows&logoColor=white" alt="CMD">
 <img src="https://img.shields.io/badge/Visual_Studio_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" alt="Visual Studio Code">
+<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git">
+<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java">
+<img src="https://img.shields.io/badge/AI-6d28d9?style=flat-square" alt="AI">
+<img src="https://img.shields.io/badge/Google_AI_Studio-4285F4?style=flat-square&logo=google&logoColor=white" alt="Google AI Studio">
+<img src="https://img.shields.io/badge/Grok_AI-171717?style=flat-square" alt="Grok AI">
+<img src="https://img.shields.io/badge/Claude_AI-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude AI">
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
 </p>
-
-I use these tools for programming practice, exploring AI assistants and version control. I am also learning Windows command-line fundamentals.
 
 ## Engineering & automation interests
 
