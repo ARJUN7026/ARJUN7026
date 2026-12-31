@@ -2,7 +2,7 @@
 
 # Arjun
 
-### Mechanical Design Engineer | AI & Automation Enthusiast
+### Mechanical Design Engineer and Estimation engineer at WINDOORS LLP| AI & Automation Enthusiast
 
 Mechanical design · Programming · AI-assisted workflows
 
