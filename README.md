@@ -2,7 +2,7 @@
 
 # Arjun
 
-### Mechanical Design Engineer and Estimation engineer 
+### Mechanical Design Engineer and Estimation engineer @WINDSLLP
 
 Mechanical design · Programming · AI-assisted workflows
 
